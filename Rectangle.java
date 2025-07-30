@@ -1,7 +1,5 @@
 /**
- * This class represents a rectangle by width and height. The class is not
- * correctly written, because the getArea() method always returns 0. Modify the
- * getArea() method so that it behaves as it is documented.
+ * Represents a rectangle by width and height.
  */
 public class Rectangle
 {
@@ -18,17 +16,18 @@ public class Rectangle
     {
         return width;
     }
-
+    
     public int getHeight()
     {
         return height;
     }
 
-    /**
-     * Returns the area of the rectangle, or 0 if the width or the
-     * height is negative.
-     */
-    public int getArea() {
-        return 0;
+    public int getArea()
+    {
+        int area = width * height;
+        if (width < 0 || height < 0)
+            return 0;
+        else
+            return area;
     }
 }
